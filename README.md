@@ -1,5 +1,7 @@
 # Workshop inbox
 
+> The current version of this chat lives in [frontend-cases](https://github.com/creator-woow/frontend-cases/tree/main/src/widgets/chat). This repository keeps the first version.
+
 A responsive customer chat for a fictional bike workshop. Built with Next.js 16, React 19, TypeScript, Tailwind CSS 4 and Zustand.
 
 **[Open the live demo](https://creator-woow.github.io/chat-demo/)**
