@@ -2,6 +2,8 @@
 
 A responsive customer chat for a fictional bike workshop. Built with Next.js 16, React 19, TypeScript, Tailwind CSS 4 and Zustand.
 
+**[Open the live demo](https://creator-woow.github.io/chat-demo/)**
+
 This is a frontend demo. There is no server: customer replies and connection loss are simulated in the browser, and data resets on reload. All people and repairs are made up.
 
 ## What to try
