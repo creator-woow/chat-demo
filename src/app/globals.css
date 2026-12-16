@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+  --canvas: #e7edea;
+  --surface: #ffffff;
+  --thread: #f3f6f4;
+  --ink: #12211c;
+  --muted: #566660;
+  --line: #d5ded9;
+  --pine: #1c4a3c;
+  --on-pine: #ffffff;
+  --pine-soft: #dceae3;
+  --link: #1c4a3c;
+  --signal: #e8e23a;
+  --on-signal: #23260c;
+  --danger: #ae2219;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #0a110e;
+    --surface: #131d19;
+    --thread: #0e1613;
+    --ink: #e5ede9;
+    --muted: #96a69f;
+    --line: #25332d;
+    --pine: #25614f;
+    --pine-soft: #1d2f28;
+    --link: #93d1ba;
+    --danger: #ff9389;
+  }
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-thread: var(--thread);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-pine: var(--pine);
+  --color-on-pine: var(--on-pine);
+  --color-pine-soft: var(--pine-soft);
+  --color-link: var(--link);
+  --color-signal: var(--signal);
+  --color-on-signal: var(--on-signal);
+  --color-danger: var(--danger);
+  --font-sans: var(--font-hanken);
+  --animate-typing: typing 1.2s ease-in-out infinite;
+
+  @keyframes typing {
+    0%,
+    60%,
+    100% {
+      opacity: 0.3;
+    }
+    30% {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  body {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans), system-ui, sans-serif;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
